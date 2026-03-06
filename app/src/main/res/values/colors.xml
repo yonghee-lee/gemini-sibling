@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Colors (Removed unused default materials like purple) -->
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    
+    <!-- App Colors -->
+    <color name="primary">#1E88E5</color>
+    <color name="primary_dark">#1565C0</color>
+    <color name="primary_light">#42A5F5</color>
+    <color name="accent">#00BFA5</color>
+    
+    <!-- Console Colors -->
+    <color name="console_background">#1E1E1E</color>
+    <color name="sidebar_background">#FFFFFF</color>
+    <color name="console_text">#D4D4D4</color>
+    <color name="console_text_stdout">#4EC9B0</color>
+    <color name="console_text_stderr">#F14C4C</color>
+    <color name="console_text_info">#569CD6</color>
+    <color name="console_text_system">#808080</color>
+    <color name="console_input_background">#2D2D2D</color>
+    
+    <!-- Status Colors -->
+    <color name="status_running">#4CAF50</color>
+    <color name="status_stopped">#F44336</color>
+    <color name="status_starting">#FF9800</color>
+    
+    <!-- General -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

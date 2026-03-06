@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Leda</string>
+    
+    <!-- Console Activity -->
+    <string name="console_title">Console</string>
+    <string name="hint_command">Enter command…</string>
+    <string name="btn_send">Send</string>
+    <string name="btn_clear">Clear</string>
+    <string name="btn_stop">Stop</string>
+    <string name="menu_settings">Settings</string>
+    <string name="menu_build">Build APK</string>
+    
+    <!-- Engine Service -->
+    <string name="notification_channel_name">Engine Service</string>
+    <string name="notification_channel_desc">Notification for Gemini Engine service</string>
+    <string name="notification_title">Gemini Engine Running</string>
+    <string name="notification_text">Engine is active and ready for commands</string>
+    <string name="notification_starting">Starting engine…</string>
+    <string name="notification_error">Engine error - tap to restart</string>
+    
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_auto_start">Auto-start on boot</string>
+    <string name="settings_auto_start_desc">Start engine automatically when device boots</string>
+    <string name="settings_yolo_mode">YOLO Mode</string>
+    <string name="settings_yolo_mode_desc">Auto-execute without confirmation (NOT RECOMMENDED)</string>
+    <string name="settings_log_level">Log Level</string>
+    <string name="settings_engine_port">Engine Port</string>
+    <string name="settings_engine_port_default">8765</string>
+    
+    <!-- Build Activity -->
+    <string name="build_title">Build APK</string>
+    <string name="build_status_preparing">Preparing workspace…</string>
+    <string name="build_status_compiling_res">Compiling resources…</string>
+    <string name="build_status_linking">Linking resources…</string>
+    <string name="build_status_compiling_java">Compiling Java…</string>
+    <string name="build_status_dexing">Creating DEX…</string>
+    <string name="build_status_packaging">Packaging APK…</string>
+    <string name="build_status_aligning">Aligning APK…</string>
+    <string name="build_status_signing">Signing APK…</string>
+    <string name="build_status_complete">Build complete!</string>
+    <string name="build_status_failed">Build failed</string>
+    <string name="btn_install">Install APK</string>
+    <string name="btn_cancel">Cancel</string>
+    
+    <!-- Dialogs -->
+    <string name="dialog_confirm_title">Confirmation Required</string>
+    <string name="dialog_install_title">Install APK?</string>
+    <string name="dialog_install_message">APK build completed. Do you want to install it?</string>
+    <string name="dialog_launch_title">Launch App?</string>
+    <string name="dialog_launch_message">Installation completed. Do you want to launch the app?</string>
+    <string name="btn_yes">Yes</string>
+    <string name="btn_no">No</string>
+    <string name="btn_launch">Launch</string>
+    
+    <!-- Errors -->
+    <string name="error_engine_not_running">Engine is not running</string>
+    <string name="error_connection_failed">Failed to connect to engine</string>
+    <string name="error_build_failed">Build failed: %1$s</string>
+    <string name="error_install_failed">Installation failed</string>
+</resources>

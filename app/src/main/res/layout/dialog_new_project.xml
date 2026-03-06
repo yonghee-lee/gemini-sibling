@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Project Name"
+            android:layout_marginBottom="16dp">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/dialogProjectName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="textCapWords" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Project Type"
+            android:textColor="@color/console_text"
+            android:layout_marginBottom="8dp"
+            android:textStyle="bold" />
+
+        <RadioGroup
+            android:id="@+id/dialogProjectTypeGroup"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginBottom="16dp">
+
+            <RadioButton
+                android:id="@+id/radioTypeAndroid"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Android App"
+                android:textColor="@color/console_text"
+                android:checked="true" />
+
+            <RadioButton
+                android:id="@+id/radioTypeNode"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Node.js App"
+                android:textColor="@color/console_text" />
+
+            <RadioButton
+                android:id="@+id/radioTypePythonFastApi"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Python FastAPI App"
+                android:textColor="@color/console_text" />
+        </RadioGroup>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Storage Location"
+            android:textColor="@color/console_text"
+            android:layout_marginBottom="8dp"
+            android:textStyle="bold" />
+
+        <RadioGroup
+            android:id="@+id/dialogStorageGroup"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <RadioButton
+                android:id="@+id/radioStorageInternal"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Internal Storage"
+                android:textColor="@color/console_text"
+                android:checked="true" />
+
+            <RadioButton
+                android:id="@+id/radioStorageExternal"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="SD Card / External"
+                android:textColor="@color/console_text" />
+        </RadioGroup>
+
+    </LinearLayout>
+</ScrollView>

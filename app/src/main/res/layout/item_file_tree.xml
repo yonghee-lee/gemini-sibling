@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:gravity="center_vertical"
+    android:paddingVertical="4dp"
+    android:background="?attr/selectableItemBackground">
+
+    <View
+        android:id="@+id/fileIndent"
+        android:layout_width="0dp"
+        android:layout_height="1dp" />
+
+    <ImageView
+        android:id="@+id/fileArrow"
+        android:layout_width="16dp"
+        android:layout_height="16dp"
+        android:src="@drawable/ic_arrow_drop_down"
+        android:tint="@color/console_text_system"
+        android:visibility="invisible"
+        android:scaleType="centerInside"
+        android:layout_marginEnd="2dp"/>
+
+    <ImageView
+        android:id="@+id/fileIcon"
+        android:layout_width="16dp"
+        android:layout_height="16dp"
+        android:layout_marginEnd="6dp"
+        android:src="@drawable/ic_code_file"
+        android:tint="@color/console_text_system"/>
+
+    <TextView
+        android:id="@+id/fileName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="@color/console_text"
+        android:textSize="13sp"
+        android:singleLine="true"
+        android:ellipsize="end" />
+
+</LinearLayout>
